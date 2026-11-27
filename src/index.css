@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter Tight", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Anton", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Chakra Petch", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --color-iqoo: #f0b31c;
+  --color-iqoo-deep: #c8920a;
+  --color-iqoo-soft: #fef6dd;
+  --color-iqoo-text: #8a6205;
+  --color-paper: #fafaf7;
+  --color-paper-deep: #f2f2ec;
+  --color-line: #e8e5db;
+  --bg-canvas: #fafaf7;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f2f2ec;
+  --border-subtle: rgba(0, 0, 0, 0.09);
+  --text-primary: #000000;
+  --text-secondary: #5a5a5a;
+  --accent: #f0b31c;
+  --accent-deep: #c8920a;
+  --shadow-raise: 0 1px 2px #14120a0a, 0 8px 20px -12px #14120a29;
+  --shadow-float: 0 2px 4px #14120a0d, 0 18px 40px -18px #14120a47;
+}
+
+html.dark {
+  --color-iqoo: #f0b31c;
+  --color-iqoo-deep: #f0b31c;
+  --color-iqoo-soft: rgba(240, 179, 28, 0.12);
+  --color-iqoo-text: #f0b31c;
+  --bg-canvas: #0b0b09;
+  --bg-surface: #161611;
+  --bg-elevated: #1e1e17;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --text-primary: #fafaf7;
+  --text-secondary: #a8a69e;
+  --accent: #f0b31c;
+  --accent-deep: #f0b31c;
+  --shadow-raise: 0 2px 6px rgba(0, 0, 0, 0.35), 0 12px 28px -12px rgba(0, 0, 0, 0.55);
+  --shadow-float: 0 6px 16px rgba(0, 0, 0, 0.45), 0 24px 48px -18px rgba(0, 0, 0, 0.7);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color 260ms ease, color 260ms ease;
+  }
+
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-synthesis-weight: none;
+  letter-spacing: 0.018em;
+  line-height: 1.08;
+}
+
+.font-label {
+  font-family: var(--font-label);
+}
+
+/* Signature iQOO Guide slanted high-contrast word treatment */
+.editorial-highlight {
+  display: inline-block;
+  padding: 0.03em 0.24em;
+  margin-top: 0.04em;
+  letter-spacing: 0.025em;
+  transform: skewX(-8deg);
+  font-style: italic;
+  background-color: #000000;
+  color: #f0b31c;
+}
+
+html.dark .editorial-highlight {
+  background-color: #f0b31c;
+  color: #000000;
+}
+
+/* Signature iQOO slanted tabular yellow numeral */
+.iqoo-stat-num {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-synthesis-weight: none;
+  font-style: italic;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.025em;
+  transform: skewX(-6deg);
+  display: inline-block;
+  color: #f0b31c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    transition: none;
+  }
+}

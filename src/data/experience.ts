@@ -1,0 +1,161 @@
+import type { ExperienceItem } from '../types/portfolio';
+
+export const experienceData: ExperienceItem[] = [
+  {
+    id: 'future-interns',
+    type: 'prompt-engineering',
+    organization: 'Future Interns',
+    role: 'Prompt Engineering Intern',
+    duration: '1 Month',
+    period: 'April – May 2026',
+    mode: 'Online Internship',
+    credentialSummary: 'Certificate of Completion & Letter of Recommendation (CIN: FIT/APR26/PE2386)',
+    description:
+      'Completed a one-month online Prompt Engineering internship, working on practical AI-assisted content generation, structured prompt design, and reusable prompt workflows across three applied tasks.',
+    highlights: [
+      'Built structured prompt systems using Role -> Context Block -> Output Format -> Tone Constraints -> Negative Space patterns',
+      'Delivered three complete task repositories spanning website copywriting, UGC ad frameworks, and SEO content clustering',
+      'Earned an official Certificate of Completion and Letter of Recommendation (issued 15/05/2026)',
+    ],
+    skillsApplied: [
+      'Prompt Engineering',
+      'Structured Prompt Modules',
+      'Tone Calibration',
+      'AI Content Workflows',
+    ],
+    certificateUrl: '/certificates/future-interns-certificate.pdf',
+    lorUrl: '/certificates/future-interns-lor.pdf',
+    futureTasks: [
+      {
+        id: 'future-pe-01',
+        taskNumber: 'Task 1',
+        code: 'FUTURE_PE_01',
+        title: 'AI Website Copy Generator',
+        businessContext: 'Smile Bright Dental Clinic, Vijayawada',
+        description:
+          'Created an AI-assisted website copy generation workflow for Smile Bright Dental Clinic using a reusable Business Context Block and negative-space tone constraints.',
+        workCompleted: [
+          'Business context analysis and local trust positioning',
+          'Website homepage hero, sub-headline, and intro copy generation',
+          'Structured service descriptions and booking call-to-action content',
+          'Reusable prompt modules (homepage, services, CTA, tone adapter)',
+        ],
+        githubUrl: 'https://github.com/Jithamanyu0210/FUTURE_PE_01',
+        previewImageUrl: '/images/future-pe-01.svg',
+      },
+      {
+        id: 'future-pe-02',
+        taskNumber: 'Task 2',
+        code: 'FUTURE_PE_02',
+        title: 'UGC Ad Content Pack – Minimalist Skincare',
+        businessContext: 'Minimalist (10% Niacinamide + Zinc Serum)',
+        description:
+          'Developed an AI-assisted user-generated-content advertising pack and interactive HTML content browser for Minimalist skincare products.',
+        workCompleted: [
+          'UGC hook generation across 6 hook frameworks (problem, curiosity, transformation, social proof)',
+          'Short-form advertising scripts tailored for Instagram Reels and YouTube Shorts',
+          'Product-focused captions, hashtags, and call-to-action variations',
+          'Reusable prompt library and interactive HTML content pack viewer',
+        ],
+        githubUrl: 'https://github.com/Jithamanyu0210/FUTURE_PE_02',
+        previewImageUrl: '/images/future-pe-02.jpeg',
+      },
+      {
+        id: 'future-pe-03',
+        taskNumber: 'Task 3',
+        code: 'FUTURE_PE_03',
+        title: 'AI SEO Blog & Content Cluster Generator',
+        businessContext: 'PixelRank Digital, Hyderabad',
+        description:
+          'Created an AI-assisted SEO content strategy and full pillar-plus-supporting blog cluster tailored for local search intent in Hyderabad.',
+        workCompleted: [
+          'SEO keyword research and search-intent mapping (awareness to decision)',
+          'Pillar blog content and 5 internally linked supporting blog articles',
+          'Local SEO strategy and content cluster architecture diagram',
+          'Reusable prompt workflows for keyword research, blogs, and clusters',
+        ],
+        githubUrl: 'https://github.com/Jithamanyu0210/FUTURE_PE_03',
+        previewImageUrl: '/images/future-pe-03.svg',
+      },
+    ],
+  },
+  {
+    id: 'aws-academy',
+    type: 'aws-cloud',
+    organization: 'AWS Academy (AICTE – EduSkills & APSCHE)',
+    role: 'Cloud Virtual Intern',
+    duration: '3 Months (120 Hours)',
+    period: 'April – June 2026',
+    mode: 'Virtual Internship',
+    credentialSummary:
+      'Grade O (Outstanding) · Cloud Foundations (20h) & Cloud Architecting (60h) Badges',
+    description:
+      'Completed a structured AWS Academy Cloud Virtual Internship through AICTE–EduSkills and APSCHE, developing foundational knowledge of cloud computing, AWS services, cloud infrastructure, and cloud architecture.',
+    highlights: [
+      'Completed both AWS Academy Graduate – Cloud Foundations (20 hours) and Cloud Architecting (60 hours) training badges',
+      'Awarded Grade O (Outstanding) in the AICTE–EduSkills Virtual Internship and completed the 120-hour APSCHE Short-Term Internship',
+      'Explored core cloud architecture patterns, security/IAM concepts, networking, compute, storage, and decoupled microservices',
+    ],
+    skillsApplied: [
+      'AWS Cloud Foundations',
+      'AWS Cloud Architecting',
+      'EC2 & Lambda',
+      'S3 & RDS',
+      'IAM, KMS & VPC',
+      'Route 53 & SQS',
+    ],
+    certificateUrl: '/certificates/aws-cloud-virtual-internship.pdf',
+    secondaryCertificateUrl: '/certificates/aws-apsche-short-term-internship.pdf',
+    offerLetterUrl: '/certificates/aws-cloud-offer-letter.pdf',
+    awsLearningAreas: [
+      {
+        id: 'cloud-fundamentals',
+        title: 'Cloud Computing Fundamentals',
+        subtitle: 'Core concepts, economics & infrastructure',
+        topics: [
+          'Cloud computing concepts, economics, and billing models',
+          'Cloud deployment and service models',
+          'Benefits of cloud adoption and scalability',
+          'Cloud infrastructure fundamentals and automatic scaling/monitoring',
+        ],
+      },
+      {
+        id: 'aws-foundations',
+        title: 'AWS Cloud Foundations',
+        subtitle: '20 Hours · Issued 27 May 2026',
+        topics: [
+          'AWS global infrastructure concepts',
+          'Core cloud compute, storage, and database concepts',
+          'Cloud security, networking, and content delivery basics',
+          'Basic cloud resource management and monitoring',
+        ],
+        badgePdfUrl: '/certificates/aws-cloud-foundations-badge.pdf',
+        credlyUrl: 'https://www.credly.com/go/nsmDTH1i',
+      },
+      {
+        id: 'cloud-architecture',
+        title: 'AWS Cloud Architecting',
+        subtitle: '60 Hours · Issued 02 June 2026',
+        topics: [
+          'Designing scalable, highly available, and reliable cloud solutions',
+          'Cloud networking fundamentals including VPC networking and VPC peering',
+          'Identity & encryption governance and decoupled microservice architectures',
+          'Data engineering patterns, disaster recovery planning, and Solutions Architect fundamentals',
+        ],
+        services: [
+          'EC2',
+          'S3',
+          'IAM',
+          'KMS',
+          'VPC',
+          'RDS',
+          'Route 53',
+          'Amazon SQS',
+          'AWS Lambda',
+        ],
+        badgePdfUrl: '/certificates/aws-cloud-architecting-badge.pdf',
+        credlyUrl: 'https://www.credly.com/go/8qxyDvHo',
+      },
+    ],
+  },
+];

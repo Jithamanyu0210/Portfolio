@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siripurapu Jithamanyu | Computer Science Student &amp; Aspiring Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Siripurapu Jithamanyu - Computer Science undergraduate at PVPSIT (CGPA 9.31/10) building intelligent applications through full-stack development and machine learning."
+    />
+    <meta name="author" content="Siripurapu Jithamanyu" />
+    <meta name="theme-color" content="#FAFAF7" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Siripurapu Jithamanyu | Aspiring Software Engineer" />
+    <meta
+      property="og:description"
+      content="Building intelligent applications and solving real-world problems through software development, AI and technology."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Siripurapu Jithamanyu | Aspiring Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack software engineering and machine learning portfolio of Siripurapu Jithamanyu."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:wght@400;500;600;700&family=Inter+Tight:ital,wght@0,300..900;1,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+          root.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#f0b31c]/35 selection:text-black dark:selection:bg-[#f0b31c] dark:selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
